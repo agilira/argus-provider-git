@@ -4,7 +4,7 @@ go 1.25
 
 require (
 	github.com/agilira/go-errors v1.1.1
-	github.com/go-git/go-git/v5 v5.16.3
+	github.com/go-git/go-git/v5 v5.16.4
 	github.com/pelletier/go-toml/v2 v2.2.4
 	gopkg.in/yaml.v3 v3.0.1
 )
